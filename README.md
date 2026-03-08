@@ -10,6 +10,8 @@ This program will automatically find the DisplayLink process and set the priorit
 # Usage
 Be careful, please use the 64-bit (x64) version in 64-bit Windows. (32-bit version does not work in 64-bit OS because 32-bit process can not access 64-bit process in 64-bit Windows)
 
+**For Windows on `ARM64` system, you should use the `x64` version!**
+
 The first argument is the process name to be looked for (without .exe). The second argument is the dll name prefix to be looked for.
 
 In Windows 10+, you can just run it without any arguments. it will set [WUDFHost] as the process name and [dlidusb] as the dll name prefix.
